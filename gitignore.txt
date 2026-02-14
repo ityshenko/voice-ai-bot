@@ -1,0 +1,11 @@
+*.pyc
+__pycache__/
+*.db
+*.log
+temp_*
+*.mp3
+*.ogg
+.env
+.DS_Store
+venv/
+env/
